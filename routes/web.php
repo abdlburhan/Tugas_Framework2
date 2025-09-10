@@ -3,6 +3,7 @@
 use App\Http\Controllers\BukuController;
 use App\Http\Controllers\HomeController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MahasiswaController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -19,4 +20,7 @@ Route::get('/about', function () {
 });
 
 Route::get('/home', [HomeController::class, 'home']);
+
 Route::get('/buku', [BukuController::class, 'index']);
+
+Route::get('/mahasiswa', [MahasiswaController::class, 'index']);
